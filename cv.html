@@ -4,107 +4,109 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>CV — Yu Sugihara</title>
+  <meta name="description" content="Curriculum Vitae of Yu Sugihara, Team Leader at The Sainsbury Laboratory, Norwich, UK." />
+  <meta property="og:title" content="CV — Yu Sugihara" />
+  <meta property="og:description" content="Curriculum Vitae of Yu Sugihara, Team Leader at The Sainsbury Laboratory, Norwich, UK." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://yusugihara.github.io/cv.html" />
+  <meta property="og:image" content="https://yusugihara.github.io/images/y-sugihara.jpg" />
+  <meta name="twitter:card" content="summary" />
   <link rel="icon" type="image/png" href="images/favicon.png" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css?v=2" />
+  <script defer src="scripts/site.js?v=2"></script>
 </head>
-<body class="page-cv" data-header-hide-at="28">
+<body class="page-cv">
   <header class="site-header">
-    <a class="brand" href="index.html">Yu Sugihara</a>
-    <nav class="nav">
-      <a href="index.html">Home</a>
-      <a href="publications.html">Publications</a>
-      <a href="team-highlights.html">Highlights</a>
-      <a href="cv.html" aria-current="page">CV</a>
-    </nav>
+    <div class="header-inner">
+      <a class="brand" href="index.html">Yu Sugihara</a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="publications.html">Publications</a>
+        <a href="team-highlights.html">Highlights</a>
+        <a href="cv.html" aria-current="page">CV</a>
+      </nav>
+    </div>
   </header>
 
   <main class="container">
-    <!-- Top identity block -->
-    <section class="hero cv">
-      <img class="avatar" src="images/y-sugihara.jpg" alt="Portrait of Yu Sugihara">
+    <section class="hero">
+      <picture>
+        <source srcset="images/y-sugihara.webp" type="image/webp" />
+        <img class="avatar" src="images/y-sugihara.jpg" alt="Portrait of Yu Sugihara" width="156" height="156" />
+      </picture>
       <div>
         <h1>Yu Sugihara</h1>
         <p class="role">Team Leader</p>
-        <p class="affil">The Sainsbury Laboratory, Norwich, UK</p>
+        <p class="affiliation">The Sainsbury Laboratory, Norwich, UK</p>
+        <p class="bio-line">Research focus: crop evolution, plant–pathogen interactions, and NLR immune receptors.</p>
         <p class="email">yu.sugihara@tsl.ac.uk</p>
-        <p class="subnote">Research focus: crop evolution, plant–pathogen interactions, NLR immune receptors.</p>
+        <div class="cv-actions">
+          <a class="chip" href="CV/Yu_Sugihara_CV.pdf" target="_blank" rel="noopener">Download full CV (PDF) &#8599;</a>
+        </div>
       </div>
     </section>
 
-    <!-- Education -->
-    <section class="card section-block" data-hide-header-trigger>
-      <h3>Education</h3>
-      <ul>
-        <li>2023 — <strong>Ph.D.</strong>, Graduate School of Agriculture, Kyoto University, Japan</li>
-        <li>2020 — <strong>M.Sc.</strong>, Graduate School of Agriculture, Kyoto University, Japan</li>
-        <li>2018 — <strong>B.Sc.</strong>, Department of Agriculture, Kyoto University, Japan</li>
+    <section class="card section-block cv-section">
+      <h2>Research Experience</h2>
+      <ul class="timeline">
+        <li class="timeline-item">
+          <span class="timeline-date">Jan. 2025–present</span>
+          <span class="timeline-detail"><strong>Team Leader</strong>, The Sainsbury Laboratory, UK</span>
+        </li>
+        <li class="timeline-item">
+          <span class="timeline-date">Apr. 2024–Nov. 2024</span>
+          <span class="timeline-detail"><strong>Postdoc</strong>, Iwate Biotechnology Research Center, Japan</span>
+        </li>
+        <li class="timeline-item">
+          <span class="timeline-date">Apr. 2023–Mar. 2024</span>
+          <span class="timeline-detail"><strong>Postdoc</strong>, The Sainsbury Laboratory, UK (Sophien Kamoun group)</span>
+        </li>
+        <li class="timeline-item">
+          <span class="timeline-date">Oct. 2021–Mar. 2023</span>
+          <span class="timeline-detail"><strong>Intern</strong>, The Sainsbury Laboratory, UK (Sophien Kamoun group)</span>
+        </li>
+        <li class="timeline-item">
+          <span class="timeline-date">Apr. 2019–Sep. 2021</span>
+          <span class="timeline-detail"><strong>Visiting Researcher</strong>, Iwate Biotechnology Research Center, Japan</span>
+        </li>
+      </ul>
+    </section>
+
+    <section class="card section-block cv-section">
+      <h2>Education</h2>
+      <ul class="timeline">
+        <li class="timeline-item">
+          <span class="timeline-date">2023</span>
+          <span class="timeline-detail"><strong>Ph.D.</strong>, Graduate School of Agriculture, Kyoto University, Japan</span>
+        </li>
+        <li class="timeline-item">
+          <span class="timeline-date">2020</span>
+          <span class="timeline-detail"><strong>M.Sc.</strong>, Graduate School of Agriculture, Kyoto University, Japan</span>
+        </li>
+        <li class="timeline-item">
+          <span class="timeline-date">2018</span>
+          <span class="timeline-detail"><strong>B.Sc.</strong>, Department of Agriculture, Kyoto University, Japan</span>
+        </li>
       </ul>
       <p class="subnote">Supervisor: Prof. Ryohei Terauchi</p>
     </section>
 
-    <!-- Research Experience -->
-    <section class="card section-block">
-      <h3>Research Experience</h3>
-      <ul>
-        <li>Jan. 2025–present — <strong>Team Leader</strong>, The Sainsbury Laboratory, UK</li>
-        <li>Apr. 2024–Nov. 2024 — <strong>Postdoc</strong>, Iwate Biotechnology Research Center, Japan</li>
-        <li>Apr. 2023–Mar. 2024 — <strong>Postdoc</strong>, The Sainsbury Laboratory, UK (Sophien Kamoun group)</li>
-        <li>Oct. 2021–Mar. 2023 — <strong>Intern</strong>, The Sainsbury Laboratory, UK (Sophien Kamoun group)</li>
-        <li>Apr. 2019–Sep. 2021 — <strong>Visiting Researcher</strong>, Iwate Biotechnology Research Center, Japan</li>
+    <section class="card section-block cv-section">
+      <h2>Awards</h2>
+      <ul class="timeline">
+        <li class="timeline-item">
+          <span class="timeline-date">Aug. 2024</span>
+          <span class="timeline-detail"><strong>Postdoctoral oral presentation award</strong> — <span class="italic">The 26th Annual Meeting of Society for Evolutionary Studies, Japan</span></span>
+        </li>
       </ul>
     </section>
-
-    <!-- Awards -->
-    <section class="card section-block">
-      <h3>Awards</h3>
-      <ul>
-        <li>Postdoctoral oral presentation award — <i>The 26th Annual Meeting of Society for Evolutionary Studies</i>, Japan (Aug. 2024)</li>
-      </ul>
-    </section>
-
-    <!-- Download link -->
-    <p class="cv-download">
-      <a href="https://github.com/YuSugihara/YuSugihara.github.io/blob/master/CV/Yu_Sugihara_CV.pdf" target="_blank" rel="noopener">Download full CV (PDF)</a>
-    </p>
 
     <footer class="site-footer">
       <p>&copy; <span id="year" data-launch-year="2021"></span> Yu Sugihara</p>
     </footer>
-
-    <script>
-      (function () {
-        const yearEl = document.getElementById('year');
-        if (yearEl) {
-          const launchYear = Number(yearEl.dataset.launchYear);
-          const currentYear = new Date().getFullYear();
-          if (Number.isFinite(launchYear) && launchYear > 1900 && launchYear <= currentYear) {
-            yearEl.textContent = launchYear === currentYear ? String(currentYear) : `${launchYear}-${currentYear}`;
-          } else {
-            yearEl.textContent = String(currentYear);
-          }
-        }
-
-        const header = document.querySelector('.site-header');
-        const triggerEl = document.querySelector('[data-hide-header-trigger]');
-        const hideAt = Number(document.body.dataset.headerHideAt);
-        if (!header) return;
-        if (!Number.isFinite(hideAt) && !triggerEl) return;
-
-        const toggleHeader = () => {
-          const triggerY = Number.isFinite(hideAt)
-            ? hideAt
-            : (triggerEl.getBoundingClientRect().top + window.scrollY - header.offsetHeight - 8);
-          document.body.classList.toggle('hide-sticky-header', window.scrollY >= triggerY);
-        };
-
-        toggleHeader();
-        window.addEventListener('scroll', toggleHeader, { passive: true });
-        window.addEventListener('resize', toggleHeader);
-      })();
-    </script>
-    
   </main>
 </body>
 </html>
