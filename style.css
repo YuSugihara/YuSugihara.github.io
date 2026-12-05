@@ -343,6 +343,7 @@ p{ margin:0 }
   display:inline-flex;
   align-items:center;
   gap:6px;
+  margin-left:auto;
   font-size:.8rem;
   color:var(--muted);
   font-variant-numeric:tabular-nums;
